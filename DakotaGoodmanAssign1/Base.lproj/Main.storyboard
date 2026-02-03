@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="DakotaGoodmanAssign1" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sbd-bM-sZu">
+                                <rect key="frame" x="16" y="148" width="361" height="40"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="Unit Conversion App">
+                                        <attributes>
+                                            <font key="NSFont" size="36" name="TimesNewRomanPS-BoldMT"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="HWr-gY-juF">
+                                <rect key="frame" x="25" y="218" width="343" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Converted Units Appear Here" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TRh-xN-Gh3">
+                                <rect key="frame" x="25" y="409" width="343" height="24"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="Ztv-Iw-dMc"/>
+                                    <constraint firstAttribute="width" constant="343" id="laL-u6-6Am"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uv9-rm-O4j">
+                                <rect key="frame" x="223" y="299" width="120" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="131-vc-ERj"/>
+                                    <constraint firstAttribute="width" constant="120" id="ppq-Mh-aok"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Convert">
+                                    <color key="baseBackgroundColor" systemColor="systemPurpleColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="convertButtonWithSender:" destination="BYZ-38-t0r" eventType="touchUpInside" id="yCA-zb-YUa"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="htl-LL-q83">
+                                <rect key="frame" x="50" y="299" width="120" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="Q3q-8L-ERH"/>
+                                    <constraint firstAttribute="width" constant="120" id="iwy-cb-gjN"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Units">
+                                    <color key="baseBackgroundColor" systemColor="systemPurpleColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="unitButtonWithSender:" destination="BYZ-38-t0r" eventType="touchUpInside" id="FdH-hI-zUz"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemTealColor"/>
+                        <constraints>
+                            <constraint firstItem="htl-LL-q83" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="50" id="12w-06-1lg"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="HWr-gY-juF" secondAttribute="trailing" constant="25" id="1Lk-Vy-9C2"/>
+                            <constraint firstItem="uv9-rm-O4j" firstAttribute="top" secondItem="HWr-gY-juF" secondAttribute="bottom" constant="47" id="5Cm-VU-K6i"/>
+                            <constraint firstItem="TRh-xN-Gh3" firstAttribute="top" secondItem="htl-LL-q83" secondAttribute="bottom" constant="40" id="BFc-g5-z6f"/>
+                            <constraint firstItem="htl-LL-q83" firstAttribute="top" secondItem="HWr-gY-juF" secondAttribute="bottom" constant="47" id="Qhj-rI-9nH"/>
+                            <constraint firstItem="HWr-gY-juF" firstAttribute="top" secondItem="Sbd-bM-sZu" secondAttribute="bottom" constant="30" id="SEr-8n-Lxf"/>
+                            <constraint firstItem="Sbd-bM-sZu" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="XYA-Eb-gDl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="uv9-rm-O4j" secondAttribute="trailing" constant="50" id="aWa-a1-LBb"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Sbd-bM-sZu" secondAttribute="trailing" constant="16" id="ljS-81-eqo"/>
+                            <constraint firstItem="HWr-gY-juF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="25" id="nfy-4i-kuD"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="TRh-xN-Gh3" secondAttribute="trailing" constant="25" id="p9F-op-wsk"/>
+                            <constraint firstItem="Sbd-bM-sZu" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="30" id="qBx-iK-hpb"/>
+                            <constraint firstItem="TRh-xN-Gh3" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="25" id="vf9-UV-Xpf"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="ConvertButton" destination="uv9-rm-O4j" id="zA7-GN-hPY"/>
+                        <outlet property="InputTextField" destination="HWr-gY-juF" id="3z3-rh-wJr"/>
+                        <outlet property="MainScreenHeading" destination="Sbd-bM-sZu" id="jVn-Rl-C8H"/>
+                        <outlet property="OutputLabel" destination="TRh-xN-Gh3" id="3b1-FO-Era"/>
+                        <outlet property="UnitsButton" destination="htl-LL-q83" id="Ocu-ex-BmJ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="54.198473282442748" y="-34.507042253521128"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemGray6Color">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980000004" green="0.32156862749999998" blue="0.87058823529999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.18823529410000001" green="0.69019607839999997" blue="0.78039215689999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
